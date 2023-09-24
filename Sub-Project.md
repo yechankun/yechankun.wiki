@@ -7,7 +7,7 @@
         <div class="box_description">
         타입스크립트 블록체인 토이 프로젝트
         </div>
-        <div class="link"><a href="https://github.com/redniche/TypeChain">깃허브 링크</a></div>
+        <div class="link"><a href="https://github.com/yechankun/TypeChain">깃허브 링크</a></div>
         <div class="date">2021.02, 2021.08, 2021.12 잠깐잠깐</div>
         <ul class="list">
             <li class="item">노마드코더 기반 학습</li>
@@ -58,7 +58,7 @@
         <div class="box_description">
         방송 아바타용 토이 프로젝트
         </div>
-        <div class="link"><a href="https://github.com/redniche/bongocat-Yechan">깃허브 링크</a></div>
+        <div class="link"><a href="https://github.com/yechankun/bongocat-Yechan">깃허브 링크</a></div>
         <div class="date">2020.02 ~ 2020.03</div>
         <ul class="list">
             <li class="item"><a href="https://github.com/kuroni/bongocat-osu">bongocat-osu</a>을 기반으로 구현 </li>
@@ -75,8 +75,8 @@
         <br>
         파이썬의 Django로 네이버 항공편 예약 서비스를 활용한 가상의 항공사 홈페이지와 WAS 구현
         </div>
-        <div class="link"><a href="https://github.com/redniche/AirSeat">깃허브 링크</a></div>
-        <div class="link"><a href="https://github.com/redniche/AirSeat/blob/master/8%EC%A1%B0%20%EC%B5%9C%EC%A2%85%EB%B3%B4%EA%B3%A0%EC%84%9C.hwp">최종 보고서 링크</a></div>
+        <div class="link"><a href="https://github.com/yechankun/AirSeat">깃허브 링크</a></div>
+        <div class="link"><a href="https://github.com/yechankun/AirSeat/blob/master/8%EC%A1%B0%20%EC%B5%9C%EC%A2%85%EB%B3%B4%EA%B3%A0%EC%84%9C.hwp">최종 보고서 링크</a></div>
         <div class="date">2019.09 ~ 2019.12</div>
         <ul class="list">
             <li class="item">3인 중 팀장 역할</li>
@@ -98,7 +98,7 @@
         </div>
         <div class="link"><a href="https://github.com/NeoMindStd/BrainManager">깃허브 링크</a></div>
         <div class="link"><a href="https://play.google.com/store/apps/details?id=std.neomind.brainmanager">플레이스토어 링크</a></div>
-        <div class="link"><a href="https://redniche.github.io/posts/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%EC%95%B1-%EB%B8%8C%EB%9E%98%EC%9D%B8%EB%A7%A4%EB%8B%88%EC%A0%80/">소개 링크</a></div>
+        <div class="link"><a href="https://yechankun.github.io/posts/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%EC%95%B1-%EB%B8%8C%EB%9E%98%EC%9D%B8%EB%A7%A4%EB%8B%88%EC%A0%80/">소개 링크</a></div>
         <div class="date">2019.03 ~ 2019.06</div>
         <ul class="list">
             <li class="item">4인 중 팀원 역할</li>
@@ -119,7 +119,7 @@
         자동으로 할 수 있는 윈도우폼 앱
         </div>
         <div class="link"><a href="https://github.com/redniche/Ping-Monitoring">깃허브 링크</a></div>
-        <div class="link"><a href="https://redniche.github.io/posts/%ED%95%91-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%88%B4-%EA%B0%9C%EB%B0%9C/">프로젝트 소개 링크</a></div>
+        <div class="link"><a href="https://yechankun.github.io/posts/%ED%95%91-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%88%B4-%EA%B0%9C%EB%B0%9C/">프로젝트 소개 링크</a></div>
         <div class="link"><a href="https://blog.naver.com/redniche/221251032434">첫 온라인 업로드</a></div>
         <div class="date">2018.04 ~ 2018.11</div>
         <ul class="list">
@@ -133,8 +133,8 @@
     <div class="box">
         <strong class="box_title">신경망 숫자 인식기<br/></strong>
         <div class="box_description">다층퍼셉트론 기반의 손글씨 숫자 이미지 인식기</div>
-        <div class="link"><a href="https://github.com/redniche/Neural-Number-Recognition">깃허브 링크</a></div>
-        <div class="link"><a href="https://redniche.github.io/posts/%EC%8B%A0%EA%B2%BD%EB%A7%9D-%EC%88%AB%EC%9E%90-%EC%9D%B8%EC%8B%9D%EA%B8%B0/">프로젝트 소개 링크</a></div>
+        <div class="link"><a href="https://github.com/yechankun/Neural-Number-Recognition">깃허브 링크</a></div>
+        <div class="link"><a href="https://yechankun.github.io/posts/%EC%8B%A0%EA%B2%BD%EB%A7%9D-%EC%88%AB%EC%9E%90-%EC%9D%B8%EC%8B%9D%EA%B8%B0/">프로젝트 소개 링크</a></div>
         <div class="link"><a href="https://blog.naver.com/redniche/221401615403">첫 온라인 업로드</a></div>
         <div class="date">2016.10 ~ 2016.12, 2018.07 ~ 2018.11</div>
         <ul class="list">
@@ -151,7 +151,7 @@
         고교 창원대학교 연계 R&E
         <br/>
         악보 인식 프로그램 프로젝트</div>
-        <div class="link"><a href="https://redniche.github.io/posts/%EA%B3%A0%EA%B5%90-%EC%B0%BD%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90-%EC%95%85%EB%B3%B4%EC%9D%B8%EC%8B%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/">프로젝트 소개 링크</a></div>
+        <div class="link"><a href="https://yechankun.github.io/posts/%EA%B3%A0%EA%B5%90-%EC%B0%BD%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90-%EC%95%85%EB%B3%B4%EC%9D%B8%EC%8B%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/">프로젝트 소개 링크</a></div>
         <div class="date">2013.07 ~ 2020.12</div>
         <ul class="list">
             <li class="item">C언어, OpenCV 학습</li>
